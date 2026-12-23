@@ -17,8 +17,8 @@
         <h2>Lauf 01</h2>
 
         <h3>Aufgabe 03: Forschen unter Felsen</h3>
-        <label class="row"><input type="checkbox" data-points="20"><span>Die Forschungsflagge ist gesenkt</span><em>20</em></label>
-        <label class="row"><input type="checkbox" data-points="10"><span>Bonus: und der Stein wurde wieder in seine ursprüngliche Ausgangsposition gebracht</span><em>10</em></label>
+        <label class="row"><input type="checkbox" id="stone" data-points="20"><span>Die Forschungsflagge ist gesenkt</span><em>20</em></label>
+        <label class="row"><input type="checkbox" data-needs="stone" data-points="10"><span>Bonus: und der Stein wurde wieder in seine ursprüngliche Ausgangsposition gebracht</span><em>10</em></label>
       </div>
 
       <div class="run">
@@ -40,8 +40,8 @@
         <h2>Lauf 03</h2>
 
         <h3>Aufgabe 04: Glückliches Grün</h3>
-        <label class="row"><input type="checkbox" data-points="10"><span>Ein Blatt ist vollständig entfernt worden und berührt das Nest nicht mehr</span><em>10</em></label>
-        <label class="row"><input type="checkbox" data-points="20"><span>Bonus: und das zweite Blatt ist vollständig entfernt, berührt das Nest nicht mehr, und die Laubheuschrecke ist in ihrer ursprünglichen Ausgangsposition</span><em>20</em></label>
+        <label class="row"><input type="checkbox" id="leaf" data-points="10"><span>Ein Blatt ist vollständig entfernt worden und berührt das Nest nicht mehr</span><em>10</em></label>
+        <label class="row"><input type="checkbox" data-needs="leaf" data-points="20"><span>Bonus: und das zweite Blatt ist vollständig entfernt, berührt das Nest nicht mehr, und die Laubheuschrecke ist in ihrer ursprünglichen Ausgangsposition</span><em>20</em></label>
 
         <h3>Aufgabe 05: Wandernde Wurzeln</h3>       
         <p class="question">Wie weit ist der Arm ausgestreckt?</p>
@@ -57,7 +57,7 @@
           <em>10</em>
         </label>
         <label class="row">
-          <input type="radio" name="arm" data-points="20">
+          <input type="radio" id="root" name="arm" data-points="20">
           <span>Ganz ausgestreckt</span>
           <em>20</em>
         </label>
@@ -67,8 +67,8 @@
         <h2>Lauf 04</h2>
 
         <h3>Aufgabe 01: Detaillierte Drohnenvermessung</h3>
-        <label class="row"><input type="checkbox" data-points="20"><span>Die Drohne berührt die Matte nicht mehr</span><em>20</em></label>
-        <label class="row"><input type="checkbox" data-points="10"><span>Bonus: und die LiDAR-Karte ist vollständig umgedreht, wobei sich der Scan-Marker teilweise im Vermessungsbereich befindet</span><em>10</em></label>
+        <label class="row"><input type="checkbox" id="drone" data-points="20"><span>Die Drohne berührt die Matte nicht mehr</span><em>20</em></label>
+        <label class="row"><input type="checkbox" data-needs="drone" data-points="10"><span>Bonus: und die LiDAR-Karte ist vollständig umgedreht, wobei sich der Scan-Marker teilweise im Vermessungsbereich befindet</span><em>10</em></label>
 
         <h3>Aufgabe 02: Seltene Samen</h3>
         <div class="row">
