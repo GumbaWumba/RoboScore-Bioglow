@@ -39,6 +39,12 @@ h2 {
   margin: 0 0 6px;
   font-size: 20px;
   color: var(--red);
+  display: flex;
+  justify-content: space-between;
+}
+
+h2 em {
+  font-style: normal;
 }
 
 h3 {
@@ -181,4 +187,8 @@ footer {
   text-align: center;
   background: none;
   border: none;
+}
+
+.row:has(input:disabled) {
+  display: none;
 }

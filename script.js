@@ -1,37 +1,62 @@
 const form = document.querySelector("form");
 const pointsDisplay = document.getElementById("points");
 
+function updateBonuses() {
+    const bonuses = form.querySelectorAll("input[data-needs]");
+
+    for (const bonus of bonuses) {
+        const mainTask = document.getElementById(bonus.dataset.needs);
+        bonus.disabled = !mainTask.checked;
+
+        if (bonus.disabled) {
+            bonus.checked = false;
+        }
+    }
+}
+
 function updateScore() {
+    updateBonuses();
     let total = 0;
 
-    const inputs = form.querySelectorAll("input[data-points]");
+    const runs = form.querySelectorAll(".run");
 
-    for (const input of inputs) {
-        if (input.checked) {
-            total += Number(input.dataset.points);
+    for (const run of runs) {
+        let runTotal = 0;
+        const inputs = run.querySelectorAll("input[data-points]");
 
-        } else if (input.type == "number"){
-            const list = input.dataset.points.split(",");
-            let points;
+        for (const input of inputs) {
+            if (input.checked) {
+                runTotal += Number(input.dataset.points);
 
-            if (list.length > 1) {
-                points = Number(list[input.value]);
-            } else {
-                points = Number(input.value) * Number(input.dataset.points);
+            } else if (input.type == "number"){
+                const list = input.dataset.points.split(",");
+                let points;
+
+                if (list.length > 1) {
+                    points = Number(list[input.value]);
+                } else {
+                    points = Number(input.value) * Number(input.dataset.points);
+                }
+
+                runTotal += points;
+                input.closest(".row").querySelector("em").textContent = points;
             }
-
-            total += points;
-            input.closest(".row").querySelector("em").textContent = points;
-        }
-    }   
-
+        }   
+        
+        run.querySelector("h2 em").textContent = runTotal;
+        total += runTotal;
+    }
     pointsDisplay.textContent = total;
 }
  
 form.addEventListener("change", updateScore);
 
-form.addEventListener("reset", () => {
-    setTimeout(updateScore, 0); 
+form.addEventListener("reset", (event) => {
+    if (confirm("Wirklich zurücksetzten")) {
+        setTimeout(updateScore, 0); 
+    } else {
+        event.preventDefault();
+    }
 });
 
 const stepButtons = document.querySelectorAll(".step")
@@ -49,3 +74,5 @@ for (const button of stepButtons){
         updateScore();
     });
 }
+
+updateScore();
