@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="de-CH">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>RoboScore</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="icons/icon-192.png">
+  <link rel="apple-touch-icon" href="icons/icon-180.png">
+  <meta name="theme-color" content="#d63a3a">
+</head>
+<body>
+  <form>
+    <main>
+      <div class="run">
+        <h2>Lauf 01</h2>
+
+        <h3>Aufgabe 03: Forschen unter Felsen</h3>
+        <label class="row"><input type="checkbox" data-points="20"><span>Die Forschungsflagge ist gesenkt</span><em>20</em></label>
+        <label class="row"><input type="checkbox" data-points="10"><span>Bonus: und der Stein wurde wieder in seine ursprüngliche Ausgangsposition gebracht</span><em>10</em></label>
+      </div>
+
+      <div class="run">
+        <h2>Lauf 02</h2>
+
+        <h3>Aufgabe 15: Biozentrische Baukunst</h3>
+        <label class="row"><input type="checkbox" data-points="10"><span>Das Dachfenster ist vollständig reingeschoben</span><em>10</em></label>
+
+        <h3>Aufgabe 09: Regenwaldrecherche</h3>
+        <label class="row"><input type="checkbox" data-points="10"><span>Die Forschungsplattform ist angehoben</span><em>10</em></label>
+        <label class="row"><input type="checkbox" data-points="10"><span>Die Kamerafalle ist aufgestellt</span><em>10</em></label>
+        <label class="row"><input type="checkbox" data-points="10"><span>Der Samen berührt den Baum nicht mehr</span><em>10</em></label>
+
+        <h3>Aufgabe 08: Verschlungener Dschungel</h3>
+        <label class="row"><input type="checkbox" data-points="30"><span>Die Kletterpflanze berührt die Matte</span><em>30</em></label>
+      </div>
+
+      <div class="run">
+        <h2>Lauf 03</h2>
+
+        <h3>Aufgabe 04: Glückliches Grün</h3>
+        <label class="row"><input type="checkbox" data-points="10"><span>Ein Blatt ist vollständig entfernt worden und berührt das Nest nicht mehr</span><em>10</em></label>
+        <label class="row"><input type="checkbox" data-points="20"><span>Bonus: und das zweite Blatt ist vollständig entfernt, berührt das Nest nicht mehr, und die Laubheuschrecke ist in ihrer ursprünglichen Ausgangsposition</span><em>20</em></label>
+
+        <h3>Aufgabe 05: Wandernde Wurzeln</h3>       
+        <p class="question">Wie weit ist der Arm ausgestreckt?</p>
+
+        <label class="row">
+          <input type="radio" name="arm" data-points="0" checked>
+          <span>Nicht ausgestreckt</span>
+          <em>0</em>
+        </label>
+        <label class="row">
+          <input type="radio" name="arm" data-points="10">
+          <span>Teilweise ausgestreckt</span>
+          <em>10</em>
+        </label>
+        <label class="row">
+          <input type="radio" name="arm" data-points="20">
+          <span>Ganz ausgestreckt</span>
+          <em>20</em>
+        </label>
+      </div>
+
+      <div class="run">
+        <h2>Lauf 04</h2>
+
+        <h3>Aufgabe 01: Detaillierte Drohnenvermessung</h3>
+        <label class="row"><input type="checkbox" data-points="20"><span>Die Drohne berührt die Matte nicht mehr</span><em>20</em></label>
+        <label class="row"><input type="checkbox" data-points="10"><span>Bonus: und die LiDAR-Karte ist vollständig umgedreht, wobei sich der Scan-Marker teilweise im Vermessungsbereich befindet</span><em>10</em></label>
+
+        <h3>Aufgabe 02: Seltene Samen</h3>
+        <div class="row">
+          <span>Die Samen berühren den Stiel nicht mehr<small>10 pro Samen</small></span>
+          <div class="stepper">
+            <button type="button" class="step" data-step="-1">-</button>
+            <input type="number" value="0" min="0" max="3" data-points="10" readonly>
+            <button type="button" class="step" data-step="1">+</button>
+          </div>
+          <em>0</em>
+        </div>
+      </div>
+
+      <div class="run">
+        <h2>Lauf 05</h2>
+
+        <h3>Aufgabe 15: Biozentrische Baukunst</h3>
+        <label class="row"><input type="checkbox" data-points="10"><span>Das Nistdach ist angehoben</span><em>10</em></label>
+        <label class="row"><input type="checkbox" data-points="20"><span>Die Kompostluke ist vollständig geöffnet und berührt die Matte<small>Umweltbonus: c. Bauernhof-Dock: Kompostluke extra 10p.</small></span><em>20</em></label>
+        
+        <h3>Aufgabe 11: Fenster in die Vergangenheit</h3>
+        <label class="row"><input type="checkbox" data-points="20"><span>Die Wurzelabdeckung ist heruntergeklappt und berührt die Matte</span><em>20</em></label>
+      </div>
+
+      <div class="run">
+        <h2>Lauf 06</h2>
+
+        <h3>Aufgabe 12: Uralter Urwald</h3>
+        <label class="row"><input type="checkbox" data-points="20"><span>Der Stock ist vollständig aufgestellt und berührt den Baum</span><em>20</em></label>
+        <label class="row"><input type="checkbox" data-points="10"><span>Die Stützschlaufe ist vollständig um den Pfosten gelegt</span><em>10</em></label>
+      </div>
+
+      <div class="run">
+        <h2>Lauf 07</h2>
+
+        <h3>Aufgabe 14: Aufwendiges Aufforsten</h3>
+        <div class="row">
+          <span>Die Samen sind in der Aufforstungsstation Bonus: und berühren die Matte<small>10 pro Samen</small></span>
+          <div class="stepper">
+            <button type="button" class="step" data-step="-1">-</button>
+            <input type="number" value="0" min="0" max="4" data-points="10" readonly>
+            <button type="button" class="step" data-step="1">+</button>
+          </div>
+          <em>0</em>
+        </div>
+      </div>
+
+      <div class="run">
+        <h2>Lauf 08</h2>
+
+        <h3>Aufgabe 06: Ameisenalarm</h3>
+        <div class="row">
+          <span>Die Ameise ist vollständig in ihr Nest geschoben und die Blattstücke sind im Nest<small>10 pro Blattstück</small></span>
+          <div class="stepper">
+            <button type="button" class="step" data-step="-1">-</button>
+            <input type="number" value="0" min="0" max="4" data-points="10" readonly>
+            <button type="button" class="step" data-step="1">+</button>
+          </div>
+          <em>0</em>
+        </div>
+
+        <h3>Aufgabe 07: Mysteriöses Myzel</h3>
+        <label class="row"><input type="checkbox" data-points="20"><span>Das Myzel ist vollständig ausgestreckt</span><em>20</em></label>
+        
+        <h3>Aufgabe 13: Spannende Schlüsselart</h3>
+        <label class="row"><input type="checkbox" data-points="30"><span>Eure Schlüsselart ist auf der Renaturierungsplattform und die Jungbäume sind aufgestellt.</span><em>30</em></label>
+      </div>
+
+      <div class="run">
+        <h2>Passive Punkte</h2>
+
+        <h3>Aufgabe 10: Wackelige Wirbellose</h3>
+        <label class="row"><input type="checkbox" data-points="10"><span>Das Spinnennetz ist in seiner Ausgangsposition</span><em>10</em></label>
+        <label class="row"><input type="checkbox" data-points="10"><span>Die Schnecke ist in ihrer Ausgangsposition</span><em>10</em></label>
+
+        <h3>Aufgabe 07: Mysteriöses Myzel </h3>
+        <label class="row"><input type="checkbox" data-points="10"><span>Bonus: und das vollständig ausgestreckte Myzel eines Teams und die vollständig ausgestreckte Wurzel des anderen Teams sind verknüpft</span><em>10</em></label>
+        <label class="row"><input type="checkbox" data-points="10"><span>Bonus: Eure Wurzel und das Myzel des anderen Teams sind beide vollständig ausgestreckt</span><em>10</em></label>
+
+        <h3>Präzisionsmarken</h3>
+        <div class="row">
+          <span>Wie viele Präzisionsmarken habt ihr noch?</span>
+          <div class="stepper">
+            <button type="button" class="step" data-step="-1">-</button>
+            <input type="number" value="0" min="0" max="6" data-points="0,10,15,25,35,50,50" readonly>
+            <button type="button" class="step" data-step="1">+</button>
+          </div>
+          <em>0</em>
+        </div>
+
+        <h3>Materialinspektion</h3>
+        <label class="row"><input type="checkbox" data-points="20"><span>Vor dem Match gibt es eine Materialinspektion. Wenn euer Roboter und das gesamte Material vollständig in eine Startzone passen und bei der Inspektion vor dem Match nicht höher als 30,5 cm sind</span><em>20</em></label>
+      </div>
+    </main>
+
+    <header class="score">
+      <span>RoboScore</span>
+      <strong>Punkte: <span id="points">0</span></strong>
+    </header>
+
+    <footer>
+      <button type="reset" class="btn">Zurücksetzen</button>
+    </footer>
+  </form>
+  <script src="script.js"></script>
+  <script>
+    if ("serviceWorker" in navigator) {
+      navigator.serviceWorker.register("sw.js");
+    }
+  </script>
+</body>
+</html>

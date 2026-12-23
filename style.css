@@ -1,0 +1,184 @@
+:root {
+  --red: #d63a3a;
+  --red-light: #fdeeee;
+  --text: #2b2b2b;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #ffffff;
+  color: var(--text);
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  font-size: 17px;
+  line-height: 1.4;
+}
+
+form {
+  max-width: 520px;
+  margin: 0 auto;
+  padding: 80px 16px 100px;
+}
+
+main {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.run {
+  padding: 16px;
+  border: 2px solid var(--red);
+  border-radius: 12px;
+}
+
+h2 {
+  margin: 0 0 6px;
+  font-size: 20px;
+  color: var(--red);
+}
+
+h3 {
+  margin: 0 0 6px;
+  font-size: 16px;
+  color: var(--red);
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 0;
+  border-top: 1px solid var(--red-light);
+  cursor: pointer;
+}
+
+h2 + .row {
+  border-top: none;
+}
+
+.row span {
+  flex: 1;
+}
+
+.row em {
+  font-style: normal;
+  color: var(--red);
+  font-weight: 600;
+}
+
+.row input[type="checkbox"],
+.row input[type="radio"] {
+  appearance: none;
+  flex-shrink: 0;
+  width: 26px;
+  height: 26px;
+  margin: 0;
+  background: #ffffff;
+  border: 2px solid var(--red);
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.row input[type="checkbox"]:checked,
+.row input[type="radio"]:checked {
+  background: var(--red);
+  box-shadow: inset 0 0 0 4px #ffffff;
+}
+
+.score {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 520px;
+  margin: 0 auto;
+  padding: 14px 16px;
+  background: #ffffff;
+  border-bottom: 2px solid var(--red);
+}
+
+.score > span {
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--red);
+}
+
+.score strong {
+  font-size: 20px;
+}
+
+footer {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  max-width: 520px;
+  margin: 0 auto;
+  padding: 14px 16px;
+  background: #ffffff;
+  border-top: 2px solid var(--red);
+}
+
+.btn {
+  width: 100%;
+  padding: 14px;
+  font: inherit;
+  font-weight: 600;
+  color: #ffffff;
+  background: var(--red);
+  border: 2px solid var(--red);
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.btn:active {
+  opacity: 0.8;
+}
+
+.row small {
+  display: block;
+  font-size: 14px;
+  color: #6b6b6b;
+}
+
+.stepper {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.step {
+  width: 36px;
+  height: 36px;
+  padding: 0;
+  font: inherit;
+  font-size: 22px;
+  line-height: 1;
+  color: var(--red);
+  background: #ffffff;
+  border: 2px solid var(--red);
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.step:active {
+  color: #ffffff;
+  background: var(--red);
+}
+
+.stepper input {
+  width: 36px;
+  padding: 0;
+  font: inherit;
+  font-weight: 600;
+  text-align: center;
+  background: none;
+  border: none;
+}
